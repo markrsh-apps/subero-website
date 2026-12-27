@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://subero.markrsh.com/sitemap.xml

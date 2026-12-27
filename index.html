@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Subero: subscription tracker for iPhone and iPad</title>
+  <meta name="description" content="A minimal subscription tracker for freelancers. See every subscription in one place, and how much of your income is left once they’re paid.">
+  <link rel="canonical" href="https://subero.markrsh.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Subero">
+  <meta property="og:title" content="Subero: subscription tracker for iPhone and iPad">
+  <meta property="og:description" content="A minimal subscription tracker for freelancers. See every subscription in one place, and how much of your income is left once they’re paid.">
+  <meta property="og:url" content="https://subero.markrsh.com/">
+  <meta property="og:image" content="https://subero.markrsh.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Subero. See what your subscriptions leave you.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#6155f5">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="./">Subero</a>
+    <nav aria-label="Main">
+      <a href="privacy">Privacy</a>
+      <a href="terms">Terms</a>
+      <a href="support">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap home">
+  <section class="hero">
+    <div class="hero-text">
+      <h1>See what your subscriptions <span>leave you.</span></h1>
+      <p class="lead">A minimal subscription tracker for freelancers, without the bells and whistles.</p>
+      <ul class="bullets">
+        <li>Design tools, hosting, VPNs, streaming. Every subscription in one place, with what it costs per month or year.</li>
+        <li>Add your income to see how much is left once they’re all paid.</li>
+        <li>Give each one a colour, then compare them in clear charts.</li>
+      </ul>
+      <div class="get">
+        <img class="icon" src="assets/icon.png" width="52" height="52" alt="">
+        <a class="badge" href="https://apps.apple.com/us/app/subscription-tracker-subero/id6468889771">
+          <picture>
+            <source srcset="assets/app-store-badge-white.svg" media="(prefers-color-scheme: dark)">
+            <img src="assets/app-store-badge-black.svg" width="156" height="52" alt="Download on the App Store">
+          </picture>
+        </a>
+        <p class="small">Free for iPhone and iPad.<br>Needs iOS 17 or later.</p>
+      </div>
+    </div>
+
+    <div class="chart-card">
+      <input class="period" id="period" type="checkbox" role="switch" aria-label="Show annual prices">
+      <div class="figures">
+        <div class="donut">
+          <svg viewBox="0 0 200 200" role="img" aria-label="Example donut chart. Most of the income remains after four subscriptions.">
+            <!-- The circumference is 500, so each dash length is the share of a £500 income. -->
+            <g transform="rotate(-90 100 100)" fill="none" stroke-width="36">
+              <circle cx="100" cy="100" r="79.577" stroke="#ff9500" stroke-dasharray="44 456" stroke-dashoffset="-1"/>
+              <circle cx="100" cy="100" r="79.577" stroke="#32ade6" stroke-dasharray="22 478" stroke-dashoffset="-47"/>
+              <circle cx="100" cy="100" r="79.577" stroke="#ff2d55" stroke-dasharray="8 492" stroke-dashoffset="-71"/>
+              <circle cx="100" cy="100" r="79.577" stroke="#34c759" stroke-dasharray="11 489" stroke-dashoffset="-81"/>
+              <circle cx="100" cy="100" r="79.577" stroke="var(--brand)" stroke-dasharray="405 95" stroke-dashoffset="-94"/>
+            </g>
+          </svg>
+          <p class="small">Remaining <strong><span class="monthly">£407.03</span><span class="annual">£4,884.36</span></strong></p>
+        </div>
+        <ul class="costs">
+          <li><span class="swatch" style="--c: #ff9500" aria-hidden="true"></span><span>Design tools</span><span><span class="monthly">£45.99</span><span class="annual">£551.88</span></span></li>
+          <li><span class="swatch" style="--c: #32ade6" aria-hidden="true"></span><span>Hosting</span><span><span class="monthly">£24.00</span><span class="annual">£288.00</span></span></li>
+          <li><span class="swatch" style="--c: #ff2d55" aria-hidden="true"></span><span>VPN</span><span><span class="monthly">£9.99</span><span class="annual">£119.88</span></span></li>
+          <li><span class="swatch" style="--c: #34c759" aria-hidden="true"></span><span>Streaming</span><span><span class="monthly">£12.99</span><span class="annual">£155.88</span></span></li>
+        </ul>
+        <ul class="totals small">
+          <li><span>Income</span><span><span class="monthly">£500.00</span><span class="annual">£6,000.00</span></span></li>
+          <li><span>Subscriptions</span><span><span class="monthly">£92.97</span><span class="annual">£1,115.64</span></span></li>
+        </ul>
+        <label for="period"><span class="monthly">Show annual</span><span class="annual">Show monthly</span></label>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="information">
+    <h2 id="information" class="visually-hidden">Information</h2>
+    <ul class="group links">
+      <li><a href="privacy"><span><strong>Privacy</strong><span>What Subero collects, and what it doesn’t.</span></span><svg aria-hidden="true" width="9" height="16" viewBox="0 0 9 16"><path d="M1.5 1.5 7.5 8l-6 6.5"/></svg></a></li>
+      <li><a href="terms"><span><strong>Terms</strong><span>The free app, the in-app purchase, refunds and your rights.</span></span><svg aria-hidden="true" width="9" height="16" viewBox="0 0 9 16"><path d="M1.5 1.5 7.5 8l-6 6.5"/></svg></a></li>
+      <li><a href="support"><span><strong>Support</strong><span>Restore a purchase, get a refund, or email me.</span></span><svg aria-hidden="true" width="9" height="16" viewBox="0 0 9 16"><path d="M1.5 1.5 7.5 8l-6 6.5"/></svg></a></li>
+    </ul>
+  </section>
+
+  <section class="faq" aria-labelledby="faq">
+    <h2 id="faq">Frequently asked questions</h2>
+    <div>
+      <div>
+        <h3>Is Subero free?</h3>
+        <p>It’s free to download, and you can add as many subscriptions as you need for free. There’s an optional in-app purchase.</p>
+      </div>
+      <div>
+        <h3>What if I pay for things in other currencies?</h3>
+        <p>Set your base currency, then add foreign-currency subscriptions alongside the rest.</p>
+      </div>
+      <div>
+        <h3>Can I group my subscriptions?</h3>
+        <p>Yes. There’s also a widget that shows your most and least expensive subscriptions.</p>
+      </div>
+      <div>
+        <h3>What happened to SubSnap?</h3>
+        <p>It’s the same app with a new name. SubSnap became Subero in version 1.2.0.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap small">
+    <p>© 2026 Mark Robert Sindoni Houghton · P.IVA 02779990221 · [SUPPORT EMAIL]</p>
+    <p>This site sets no cookies and loads nothing from third parties.</p>
+  </div>
+</footer>
+</body>
+</html>
