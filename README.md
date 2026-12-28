@@ -4,14 +4,6 @@ The site for [Subero](https://apps.apple.com/us/app/subscription-tracker-subero/
 
 Plain HTML and CSS. There's no build step and no JavaScript.
 
-## Before it goes live
-
-Search the `.html` files for `[` to find every placeholder:
-
-- `[SUPPORT EMAIL]`, on every page. Also add the address to the empty `mailto:` link in `support.html`.
-- `[REPLY TIME]` in `support.html`.
-- `[DATE]` and the bracketed text in `privacy.html`, `terms.html` and `support.html`. Then delete each page's "Placeholder text" notice.
-
 ## Preview
 
 Run `npx serve` in this folder. Links leave out `.html`, as GitHub Pages allows, so opening the files directly won't follow them.
